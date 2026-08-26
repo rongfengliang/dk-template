@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dkcutter.ncontiero.com/schema.json",
+  "projectName": "demo project",
+  "projectSlug": "{{ dkcutter.projectName|lower|replace(' ', '-')|trim }}"
+}
